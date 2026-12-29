@@ -9,24 +9,33 @@
 
 **An animated AI companion mascot.** Rose-pink hair, bean-shaped eyes, a red scarf, compass hairpin and notebook. Built for use in compatible sprite-based companion applications.
 
-![Animation preview](previews/all-states.gif)
+![v2 animation preview](previews/all-states.gif)
+
+**v1.0.1：优化 v1 的五帧跳跃动画，收回空闲手，双腿在腾空时自然收拢。v2 不变。**
+
+<img src="previews/v1/jump-before-after.gif" width="400" alt="v1 jump before and after">
+
+
 
 ## 下载 / Download
 
 | 资源 / Asset | 说明 / Description |
 | --- | --- |
 | [v2 spritesheet](final/spritesheet-extended.png) | 1536 × 2288；9 种动画 + 16 个视线方向 |
-| [v1 spritesheet](final/spritesheet-standard.png) | 1536 × 1872；9 种动画 |
-| [MP4 preview](previews/all-states.mp4) | 全状态动画 / all-state motion |
+| [v1 spritesheet](final/spritesheet-standard.png) | 1536 × 1872；9 种动画，跳跃已优化 / improved jump |
+| [v1 jump preview](previews/v1/idle-jump-idle.gif) | v1 待机 → 跳跃 → 待机 / idle → jump → idle |
+| [v1 jump comparison](previews/v1/jump-before-after.mp4) | 优化前后 / before and after |
+| [v1 validation](final/validation-standard.json) | v1 平台校验及逐格一致性 / platform validation and cell preservation |
+| [MP4 preview](previews/all-states.mp4) | v2 全状态动画 / all-state v2 motion |
 | [Look loop](previews/look-loop.gif) | 视线环绕 / gaze animation |
 | [Direction sheet](qa/directions.png) | 16 方向对照检查 |
 | [SHA256SUMS](SHA256SUMS) | 完整性校验 / integrity |
 
 ## 在 ChatGPT / Codex 中使用
 
-如果你的客户端支持自定义智能伙伴或桌面 Pet，将 `final/spritesheet-extended.png` 提供给支持创建自定义 Pet 的客户端或助手，请求使用该图集创建并选择 Rosette。原始 v2 图集已在制作时通过验证并应用于 Dot。各客户端及账户的功能可能不同，此仓库不包含 OpenAI 平台代码，也不自动修改账户设置。
+如果你的客户端支持自定义智能伙伴或桌面 Pet，将所需图集提供给支持创建自定义 Pet 的客户端或助手，请求使用该图集创建并选择 Rosette。v1 为 9 行标准图集，v2 为 11 行扩展图集。在一次 Linux 桌面客户端升级后的对照测试中，v1 基本稳定，v2 仍有间歇性显示异常；如遇类似现象，可优先试用 v1。此为单次使用反馈，非通用兼容性保证。两种图集均已通过平台图集校验。各客户端及账户的功能可能不同，此仓库不包含 OpenAI 平台代码，也不自动修改账户设置。
 
-For applications supporting custom sprite pets, use the v2 PNG; the nine-row v1 PNG is also provided. This repository is not a standalone app or official OpenAI project.
+For applications supporting custom sprite pets, use the nine-row v1 PNG or eleven-row v2 PNG. Prefer v1 if v2 intermittently disappears on your desktop; the optimized jump is currently exclusive to v1. The Linux client observation is specific to one tested setup, not a general compatibility guarantee. This repository is not a standalone app or official OpenAI project.
 
 ## 精灵图规范 / Atlas layout
 
@@ -62,8 +71,8 @@ The independent Python/Pillow utility validates cell geometry, alpha occupancy a
 
 ## 文件 / Structure
 
-- `final/`: the two final sprite atlases and final structural validation.
-- `previews/`: final animation GIFs, MP4, stills and avatar.
+- `final/`: the two final sprite atlases and final structural validation. The improved v1 jump is validated separately.
+- `previews/`: original v2 animation GIFs, MP4, stills and avatar; `previews/v1/` contains optimized v1 jump previews.
 - `qa/`: final visual and technical quality reports.
 - `tools/`: portable frame extraction, assembly and structural validation.
 
