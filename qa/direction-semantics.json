@@ -1,0 +1,117 @@
+{
+  "directions": [
+    {
+      "label": "000",
+      "expected": "up",
+      "observed": "up",
+      "verdict": "pass",
+      "evidence": "Oval eyes high on visible face; exposed chin and cheeks lift toward top while feet remain grounded."
+    },
+    {
+      "label": "022.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Eyes and face plane shift slightly right relative to hair silhouette; chin raised with eyes high."
+    },
+    {
+      "label": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Both eyes further toward screen-right; raised chin and high face plane distinguish upward component."
+    },
+    {
+      "label": "067.5",
+      "expected": "up-right",
+      "observed": "up-right",
+      "verdict": "pass",
+      "evidence": "Eye pair is strongly screen-right, underside of face still raised versus the next direct-right pose."
+    },
+    {
+      "label": "090",
+      "expected": "right",
+      "observed": "right",
+      "verdict": "pass",
+      "evidence": "Face plane and two oval eyes on screen-right side of head, with level gaze and stationary torso."
+    },
+    {
+      "label": "112.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "Eyes remain right of head center but move lower beneath bangs; chin starts tucking toward scarf."
+    },
+    {
+      "label": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "pass",
+      "evidence": "Eyes still on right half of head; forehead fringe advances and chin visibly bows."
+    },
+    {
+      "label": "157.5",
+      "expected": "down-right",
+      "observed": "down-right",
+      "verdict": "warning",
+      "evidence": "Both oval eyes low under bangs with slight right bias. At arc boundary there is small appearance variation; lower body remains aligned and no position or scale pop."
+    },
+    {
+      "label": "180",
+      "expected": "down",
+      "observed": "down",
+      "verdict": "pass",
+      "evidence": "Eyes low on compressed face immediately above red scarf; both eye ovals remain visible and nearly centered horizontally."
+    },
+    {
+      "label": "202.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "Low eyes under bangs shift subtly left from head center; chin remains tucked."
+    },
+    {
+      "label": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "Eye pair and face clearly shift farther screen-left and remain low; chin tucked."
+    },
+    {
+      "label": "247.5",
+      "expected": "down-left",
+      "observed": "down-left",
+      "verdict": "pass",
+      "evidence": "Both eye ovals shift left with a small residual downward pitch relative to the direct-left cardinal."
+    },
+    {
+      "label": "270",
+      "expected": "left",
+      "observed": "left",
+      "verdict": "pass",
+      "evidence": "Eyes and exposed face clearly on screen-left side of head; pitch is near level, feet and notebook stay planted."
+    },
+    {
+      "label": "292.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "Eyes still shifted left while face and chin rise relative to direct-left cardinal; visible lower face expands."
+    },
+    {
+      "label": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "pass",
+      "evidence": "Both oval eyes higher and still left of head center; upward head pitch stronger."
+    },
+    {
+      "label": "337.5",
+      "expected": "up-left",
+      "observed": "up-left",
+      "verdict": "warning",
+      "evidence": "Eyes high and left of center; face lifted toward top, left component remains. Small cross-row expression difference, anchored feet and similar scale avoid positional snap."
+    }
+  ],
+  "notes": "Reviewed final labeled direction sheet at normal size. Cross-row local pixel-difference warnings visually reviewed; center shifts 3.35 and 1 px, no visible registration pop or reversal."
+}
